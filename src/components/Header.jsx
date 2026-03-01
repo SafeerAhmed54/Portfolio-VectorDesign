@@ -19,7 +19,7 @@ const Header = () => {
     <header className="sticky top-3 z-30 mb-6">
       <div className="flex items-center justify-between gap-3 nav-glass px-4 py-2.5">
         <div className="flex items-center gap-2">
-          <div className="w-8 h-8 rounded-full border border-[rgba(63,52,42,0.16)] bg-[radial-gradient(circle_at_20%_0,#f8e1cd,#d18b5b)] shadow-md"></div>
+          <div className='w-auto h-auto'><img src="src/assests/media/PlainSmile.png" alt="logo"  className='w-10 h-auto object-cover'/></div>
           <div className="leading-tight">
             <div className="text-[0.78rem] tracking-[0.22em] uppercase text-[color:var(--muted-ink)]">Portfolio</div>
             <div className="text-[0.95rem] font-medium text-[color:var(--ink)]">Your Boho Studio</div>
@@ -35,7 +35,7 @@ const Header = () => {
         </nav>
 
         <div className="flex items-center gap-2">
-          <a href="#contact" className="pill-link desktop-only">
+          <a href="#contact" className="pill-link desktop-only text-orange-950 border border-orange-950 hover:border-orange-400 hover:text-orange-400">
             Let's talk
             <span className="text-xs">↗</span>
           </a>
